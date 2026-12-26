@@ -1,0 +1,16 @@
+# Local builds and runtime data
+*.exe
+*.zip
+*.bak
+*.tmp
+*.lnk
+*.etl
+*.log
+.vs/
+bin/
+obj/
+源码/review-*/
+源码/[0-9][0-9]-*.png
+源码/离线检查结果.txt
+源码/按键核对.txt
+源码/defaults-for-review.json
