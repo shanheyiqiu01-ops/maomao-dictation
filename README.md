@@ -6,7 +6,7 @@
 
 MaoMao Dictation is an independent Windows utility that turns the voice button on a Xiaomi Bluetooth Voice Remote 2 Pro (RC003) into a hands-free dictation toggle. Pair the remote, place your cursor in a text field, tap once, speak into your computer microphone, and tap again. The application triggers the configured WeType (微信输入法) voice-input shortcut; WeType performs speech recognition.
 
-[简体中文说明](README.zh-CN.md) · [Download releases](https://github.com/shanheyiqiu01-ops/maomao-dictation/releases)
+[简体中文说明](README.zh-CN.md) · [Windows downloads](https://github.com/shanheyiqiu01-ops/maomao-dictation/tree/downloads-v3.1.2)
 
 ## Features
 
@@ -19,10 +19,16 @@ MaoMao Dictation is an independent Windows utility that turns the voice button o
 
 The current application interface is Simplified Chinese. This English documentation explains the workflow. No remote microphone audio is captured by this utility: use an actual computer or USB microphone.
 
+## Download v3.1.2
+
+- **[Download Windows EXE](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/MaoMaoDictation-3.1.2-win-x64.exe)** (one-click setup in the app)
+- [Download Windows ZIP](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/MaoMaoDictation-3.1.2-win-x64.zip) (includes the setup guide and MIT license)
+- [SHA-256 checksums](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/SHA256SUMS.txt) · [License](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/LICENSE.txt)
+
 ## Install / first launch
 
 Requirements: Windows 10 version 1903 or later or Windows 11 (x64), .NET Framework 4.8+, Bluetooth LE, Xiaomi RC003, and WeType for voice input.
-1. Download **`MaoMaoDictation-3.1.2-win-x64.exe`** from Releases and launch it, or extract the ZIP and double-click the included executable. The build is unsigned; verify the published SHA-256 before running. No driver or third-party input method is bundled.
+1. Download **`MaoMaoDictation-3.1.2-win-x64.exe`** from the download links above and launch it, or extract the ZIP and double-click the included executable. The build is unsigned; verify the published SHA-256 before running. No driver or third-party input method is bundled.
 2. Click **一键准备** (One-click setup). Pair the remote in Windows Bluetooth settings by holding Home + Menu, then click **一键注册** (Register) to bind it and optionally install a desktop shortcut.
 3. Select WeType with Win + Space and verify its global voice-input shortcut. The default is Ctrl + Shift + Win; change the app mapping if necessary. Choose the correct physical microphone in WeType.
 4. Open **听写自检** (Dictation self-check) and test. Tap the remote's voice key to start/stop dictation in the current text field.
