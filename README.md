@@ -6,7 +6,7 @@
 
 MaoMao Dictation is an independent Windows utility that turns the voice button on a Xiaomi Bluetooth Voice Remote 2 Pro (RC003) into a hands-free dictation toggle. Pair the remote, place your cursor in a text field, tap once, speak into your computer microphone, and tap again. The application triggers the configured WeType (微信输入法) voice-input shortcut; WeType performs speech recognition.
 
-[简体中文说明](README.zh-CN.md) · [Windows downloads](https://github.com/shanheyiqiu01-ops/maomao-dictation/tree/downloads-v3.1.2)
+[简体中文说明](README.zh-CN.md) · [Windows downloads](https://github.com/shanheyiqiu01-ops/maomao-dictation/releases/tag/v3.1.2)
 
 ## Features
 
@@ -21,9 +21,9 @@ The current application interface is Simplified Chinese. This English documentat
 
 ## Download v3.1.2
 
-- **[Download Windows EXE](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/MaoMaoDictation-3.1.2-win-x64.exe)** (one-click setup in the app)
-- [Download Windows ZIP](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/MaoMaoDictation-3.1.2-win-x64.zip) (includes the setup guide and MIT license)
-- [SHA-256 checksums](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/SHA256SUMS.txt) · [License](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/LICENSE.txt)
+- **[Download Windows EXE](https://github.com/shanheyiqiu01-ops/maomao-dictation/releases/download/v3.1.2/MaoMaoDictation-3.1.2-win-x64.exe)** (one-click setup in the app)
+- [Download Windows ZIP](https://github.com/shanheyiqiu01-ops/maomao-dictation/releases/download/v3.1.2/MaoMaoDictation-3.1.2-win-x64.zip) (includes the setup guide and MIT license)
+- [SHA-256 checksums](https://github.com/shanheyiqiu01-ops/maomao-dictation/releases/download/v3.1.2/SHA256SUMS.txt) · [License](https://github.com/shanheyiqiu01-ops/maomao-dictation/releases/download/v3.1.2/LICENSE.txt)
 
 ## Install / first launch
 
