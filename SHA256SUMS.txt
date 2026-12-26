@@ -1,0 +1,2 @@
+134a9ef6ea7b9af880e6c9411305893bd5099f9b682150e4904fbe8de4a1a95a  MaoMaoDictation-3.1.2-win-x64.exe
+a15b4e1a1b734daeaa7b867e1328884832edf0ecad8e7d8272f510033151ade8  MaoMaoDictation-3.1.2-win-x64.zip
