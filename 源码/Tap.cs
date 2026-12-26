@@ -1,4 +1,4 @@
-// 小米点按听写。这个文件只包含设备判断和事件配对，不访问 Windows。
+﻿// 小米点按听写。这个文件只包含设备判断和事件配对，不访问 Windows。
 using System;
 
 namespace MiTap {

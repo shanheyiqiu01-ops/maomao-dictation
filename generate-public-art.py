@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
-root=Path(os.environ["USERPROFILE"])/"maomao-dictation-oss-3.1.2"/"源码"
+root=Path(__file__).resolve().parent/"源码"
 a=Image.open(root/"MaoMaoDictation.png").convert("RGBA")
 b=Image.new("RGBA",a.size);b.alpha_composite(a);b.save(root/"MaoMaoDictation.png",optimize=True)
 im=Image.new("RGBA",(887,1774),(0,0,0,0)); d=ImageDraw.Draw(im)

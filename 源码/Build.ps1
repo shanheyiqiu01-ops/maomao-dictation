@@ -1,4 +1,4 @@
-# Build using only the local Windows x64 .NET Framework tools. Does not start the application.
+﻿# Build using only the local Windows x64 .NET Framework tools. Does not start the application.
 param([switch]$Check,[switch]$Pictures,[string]$History='',[switch]$ExportDefaults)
 $ErrorActionPreference='Stop'
 $fr=Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319'
