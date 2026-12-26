@@ -15,9 +15,9 @@
 
 ## 直接下载 3.1.2
 
-- [Windows 安装程序（EXE）](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/MaoMaoDictation-3.1.2-win-x64.exe)
-- [Windows ZIP（程序、说明和许可证）](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/MaoMaoDictation-3.1.2-win-x64.zip)
-- [SHA-256 校验文件](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/SHA256SUMS.txt)
+- [Windows 安装程序（EXE）](https://github.com/shanheyiqiu01-ops/maomao-dictation/releases/download/v3.1.2/MaoMaoDictation-3.1.2-win-x64.exe)
+- [Windows ZIP（程序、说明和许可证）](https://github.com/shanheyiqiu01-ops/maomao-dictation/releases/download/v3.1.2/MaoMaoDictation-3.1.2-win-x64.zip)
+- [SHA-256 校验文件](https://github.com/shanheyiqiu01-ops/maomao-dictation/releases/download/v3.1.2/SHA256SUMS.txt)
 
 ## 第一次用
 
