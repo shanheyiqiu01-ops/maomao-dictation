@@ -13,6 +13,12 @@
 
 当前版本为 3.1.2；英文文档及官方下载见 [README](README.md)。
 
+## 直接下载 3.1.2
+
+- [Windows 安装程序（EXE）](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/MaoMaoDictation-3.1.2-win-x64.exe)
+- [Windows ZIP（程序、说明和许可证）](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/MaoMaoDictation-3.1.2-win-x64.zip)
+- [SHA-256 校验文件](https://github.com/shanheyiqiu01-ops/maomao-dictation/raw/a69f10668f8f7f975a50cf842ce123f9f1f01ccc/SHA256SUMS.txt)
+
 ## 第一次用
 
 1. **打开「一键准备」**。解压发布包，双击 `猫猫听写.exe`。程序检查 Windows 版本、.NET Framework、蓝牙、遥控器、微信输入法安装记录、麦克风权限和系统默认输入。缺少组件时，按对应行的提示处理。
